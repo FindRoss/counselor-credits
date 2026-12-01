@@ -1,0 +1,11 @@
+/*
+Theme Name: Counselor Credits
+Template: credits
+Description: Child theme of Credits for the Counselor Credits site.
+Version: 0.1.0
+Requires at least: 6.5
+Requires PHP: 8.0
+Text Domain: counselor-credits
+*/
+
+/* Counselor-only styles go here. They load after the parent's, on the site and in the editor. */
